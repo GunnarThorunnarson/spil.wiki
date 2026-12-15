@@ -12,7 +12,7 @@
 
 ### Dæmi um spil
 <img src="https://github.com/GunnarThorunnarson/spil/blob/main/myndir/1.png" width="50%" height="50%">
-<img src="myndir/mynd2.png" width="50%" height="50%">
-<img src="./myndir/mynd3.png" width="50%" height="50%">
-<img src="/myndir/mynd4.png" width="50%" height="50%">
-<img src="mynd5" width="50%" height="50%">
+<img src="https://github.com/GunnarThorunnarson/spil/blob/main/myndir/2.png" width="50%" height="50%">
+<img src="https://github.com/GunnarThorunnarson/spil/blob/main/myndir/3.png" width="50%" height="50%">
+<img src="https://github.com/GunnarThorunnarson/spil/blob/main/myndir/4.png" width="50%" height="50%">
+<img src="https://github.com/GunnarThorunnarson/spil/blob/main/myndir/5.png" width="50%" height="50%">
