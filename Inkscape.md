@@ -13,7 +13,6 @@
 
 #### Myndir
 - [Að flytja inn mynd og breyta í vektor (myndband)](https://www.youtube.com/watch?v=37040oburxc&list=PLm7mAipxdK9_usfFFY3WY84ZJknJEeiUZ&index=3)
-- [Inkscape Tutorial: Simple Engrave Design for Laser Printing](https://www.youtube.com/watch?v=Jjg5vTgknDg)
 - [Inkscape Tutorial: Set Up An Image for Laser Cutting](https://www.youtube.com/watch?v=pJ1X_HACw40)
 
 <!--
