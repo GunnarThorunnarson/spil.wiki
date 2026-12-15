@@ -1,4 +1,3 @@
-# Borðspil
 
 1. Búum til pappírsútgáfu af eigin borðspili og reglum.
 2. Hönnum í Inkscape borðspilið ásamt leiðkjahlutum fyrir laserskurð (krossviður).
