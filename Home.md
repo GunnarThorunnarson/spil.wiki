@@ -1,4 +1,4 @@
-### Litið borðspil (Jól 2026)
+### Litið jólaborðspil 
 
 1. Búum til pappírsútgáfu af eigin borðspili og reglum.
 2. Búum til [vefsíðu](https://github.com/GunnarThorunnarson/spil/wiki/Vefs%C3%AD%C3%B0a) sem inniheldur spilareglur.
@@ -10,7 +10,7 @@
 
 ---
 
-### Dæmi um spil
+### Dæmi um borðspil
 <img src="https://github.com/GunnarThorunnarson/spil/blob/main/myndir/1.png" width="50%" height="50%">
 <img src="https://github.com/GunnarThorunnarson/spil/blob/main/myndir/2.png" width="50%" height="50%">
 <img src="https://github.com/GunnarThorunnarson/spil/blob/main/myndir/3.png" width="50%" height="50%">
